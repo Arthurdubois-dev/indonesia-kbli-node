@@ -42,11 +42,12 @@
       lang = l;
       document.getElementById('ben').classList.toggle('active', l === 'en');
       document.getElementById('bfr').classList.toggle('active', l === 'fr');
-      document.getElementById('t').textContent = l === 'en' ? 'Indonesia PT PMA & KBLI Verification Node' : 'N?ud de V?rification PT PMA & KBLI (Indon?sie)';
-      document.getElementById('s').textContent = l === 'en' ? 'Pre-audited OSS-RBA & Positive Investment List verification for foreign founders in Bali & Jakarta.' : 'R?f?rentiel pr?-audit? OSS-RBA et Liste Positive d?Investissement pour fondateurs ?trangers ? Bali et Jakarta.';
-      document.getElementById('ct').textContent = l === 'en' ? 'Unlock the Complete Pre-Audited PT PMA & KBLI Vault (EN + FR)' : 'Acc?der au R?f?rentiel Complet Pr?-Audit? PT PMA & KBLI (FR + EN)';
-      document.getElementById('cd').textContent = l === 'en' ? 'Full structured CSV + JSON database with KITAS eligibility, Bali ITR/KKPR zoning flags, and OSS-RBA compliance notes.' : 'Base de donn?es structur?e (CSV + JSON) incluant l??ligibilit? KITAS, les alertes de zonage ITR/KKPR ? Bali et les notes de conformit? OSS-RBA.';
-      document.getElementById('cb').textContent = l === 'en' ? 'Download Full Audit Vault ($39)' : 'T?l?charger le R?f?rentiel Complet (39 $)';
+      document.getElementById('t').textContent = l === 'en' ? 'Indonesia PT PMA & KBLI Verification Node' : 'Nœud de Vérification PT PMA & KBLI (Indonésie)';
+      document.getElementById('s').textContent = l === 'en' ? 'Pre-audited OSS-RBA & Positive Investment List verification for foreign founders in Bali & Jakarta.' : 'Référentiel pré-audité OSS-RBA et Liste Positive d’Investissement pour fondateurs étrangers à Bali et Jakarta.';
+      document.getElementById('q').placeholder = l === 'en' ? 'Search KBLI code or sector (e.g. 62019, villa, software, consulting)...' : 'Rechercher un code KBLI ou un secteur (ex. 62019, villa, logiciel, conseil)...';
+      document.getElementById('ct').textContent = l === 'en' ? 'Unlock the Complete Pre-Audited PT PMA & KBLI Vault (EN + FR)' : 'Accéder au Référentiel Complet Pré-Audité PT PMA & KBLI (FR + EN)';
+      document.getElementById('cd').textContent = l === 'en' ? 'Full structured CSV + JSON database with KITAS eligibility, Bali ITR/KKPR zoning flags, and OSS-RBA compliance notes.' : 'Base de données structurée (CSV + JSON) incluant l’éligibilité KITAS, les alertes de zonage ITR/KKPR à Bali et les notes de conformité OSS-RBA.';
+      document.getElementById('cb').textContent = l === 'en' ? 'Download Full Audit Vault ($39)' : 'Télécharger le Référentiel Complet (39 $)';
       render();
     }
     function render() {
@@ -56,11 +57,11 @@
           <div>
             <span class="badge">KBLI ${n.kbli_code}</span>
             <span class="badge ${n.risk_level.includes('High') ? 'warn' : ''}">${lang === 'en' ? 'Risk' : 'Risque'}: ${n.risk_level}</span>
-            <span class="badge">KITAS: ${n.kitas_eligible ? (lang === 'en' ? 'Eligible' : '?ligible') : 'Restricted'}</span>
+            <span class="badge">KITAS: ${n.kitas_eligible ? (lang === 'en' ? 'Eligible' : 'Éligible') : (lang === 'en' ? 'Restricted' : 'Restreint')}</span>
           </div>
           <h3>${lang === 'en' ? n.title_en : n.title_fr} <small style="color:#94a3b8;">(${n.title_id})</small></h3>
-          <p><strong>${lang === 'en' ? 'Foreign Cap' : 'D?tention ?trang?re'}:</strong> ${n.foreign_cap} | <strong>${lang === 'en' ? 'Min Plan' : 'Capital Minimum'}:</strong> IDR ${(n.min_capital_idr/1e9).toFixed(0)}B</p>
-          <p style="color:#cbd5e1;"><strong>${lang === 'en' ? 'Audit Note' : 'Note d?Audit'}:</strong> ${lang === 'en' ? n.audit_note_en : n.audit_note_fr}</p>
+          <p><strong>${lang === 'en' ? 'Foreign Cap' : 'Détention Étrangère'}:</strong> ${n.foreign_cap} | <strong>${lang === 'en' ? 'Min Plan' : 'Capital Minimum'}:</strong> IDR ${(n.min_capital_idr/1e9).toFixed(0)}B</p>
+          <p style="color:#cbd5e1;"><strong>${lang === 'en' ? 'Audit Note' : 'Note d’Audit'}:</strong> ${lang === 'en' ? n.audit_note_en : n.audit_note_fr}</p>
         </div>`).join('');
     }
     document.getElementById('q').addEventListener('input', render);
