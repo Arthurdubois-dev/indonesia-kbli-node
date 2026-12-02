@@ -1,0 +1,59 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indonesia PT PMA & KBLI Verification Node (2026 Audit)</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #e2e8f0; max-width: 860px; margin: 40px auto; padding: 0 20px; line-height: 1.6; }
+    h1 { color: #38bdf8; font-size: 1.8rem; margin-bottom: 0.4rem; }
+    .subtitle { color: #94a3b8; margin-bottom: 24px; }
+    input { width: 100%; padding: 14px; font-size: 1rem; border-radius: 8px; border: 1px solid #334155; background: #1e293b; color: #f8fafc; margin-bottom: 24px; box-sizing: border-box; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 18px; margin-bottom: 16px; }
+    .badge { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 0.8rem; font-weight: 600; background: #0284c7; color: #fff; margin-right: 8px; }
+    .warn { background: #b45309; }
+    .cta-box { background: #0c4a6e; border: 1px solid #0284c7; border-radius: 10px; padding: 20px; margin-top: 32px; text-align: center; }
+    .cta-btn { display: inline-block; margin-top: 12px; padding: 12px 24px; background: #38bdf8; color: #0f172a; font-weight: 700; text-decoration: none; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Indonesia PT PMA & KBLI Verification Node</h1>
+  <p class="subtitle">Calm, pre-audited OSS-RBA & Positive Investment List lookup for foreign founders in Bali & Jakarta.</p>
+  <input type="text" id="search" placeholder="Search by KBLI code, sector, or keyword (e.g. 62019, villa, software, consulting)..." />
+  <div id="results"></div>
+
+  <div class="cta-box">
+    <h3>Unlock the Full 50-Code Pre-Audited PT PMA Risk & Zoning Vault</h3>
+    <p>Includes full KITAS eligibility matrix, Bali ITR/KKPR zoning red flags, and OSS-RBA checklist. Updated automatically.</p>
+    <a class="cta-btn" href="#gumroad-link" target="_blank">Get Full Verification Vault ($39)</a>
+  </div>
+
+  <script>
+    let nodes = [];
+    fetch('output/kbli_sample_snapshot.json')
+      .then(r => r.json())
+      .then(data => { nodes = data; render(nodes); });
+
+    function render(list) {
+      const container = document.getElementById('results');
+      container.innerHTML = list.map(n => `
+        <div class="card">
+          <div>
+            <span class="badge">KBLI ${n.kbli_code}</span>
+            <span class="badge ${n.risk_level.includes('High') ? 'warn' : ''}">Risk: ${n.risk_level}</span>
+            <span class="badge">KITAS: ${n.kitas_eligible ? 'Eligible' : 'Restricted'}</span>
+          </div>
+          <h3>${n.title_en} <small style="color:#94a3b8;">(${n.title_id})</small></h3>
+          <p><strong>Foreign Cap:</strong> ${n.foreign_ownership_cap} | <strong>Min Plan:</strong> IDR ${(n.min_capital_idr/1e9).toFixed(0)}B</p>
+          <p style="color:#cbd5e1;"><strong>Audit Note:</strong> ${n.vagal_brake_notes}</p>
+        </div>
+      `).join('');
+    }
+
+    document.getElementById('search').addEventListener('input', e => {
+      const q = e.target.value.toLowerCase();
+      render(nodes.filter(n => JSON.stringify(n).toLowerCase().includes(q)));
+    });
+  </script>
+</body>
+</html>

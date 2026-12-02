@@ -1,0 +1,62 @@
+[
+  {
+    "kbli_code": "62019",
+    "title_id": "Aktivitas Pemrograman Komputer Lainnya",
+    "title_en": "Custom Software & App Development",
+    "sector_cluster": "Tech & Digital",
+    "foreign_ownership_cap": "100% Foreign Allowed (Positive List)",
+    "min_capital_idr": 10000000000,
+    "risk_level": "Low",
+    "kitas_eligible": true,
+    "vagal_brake_notes": "Standard PT PMA tech code; low licensing friction on OSS-RBA.",
+    "last_audited_utc": "2026-12-02 21:03:40.010141"
+  },
+  {
+    "kbli_code": "70209",
+    "title_id": "Aktivitas Konsultasi Manajemen Lainnya",
+    "title_en": "Management & Business Consulting",
+    "sector_cluster": "Advisory & Services",
+    "foreign_ownership_cap": "100% Foreign Allowed (Positive List)",
+    "min_capital_idr": 10000000000,
+    "risk_level": "Low",
+    "kitas_eligible": true,
+    "vagal_brake_notes": "High-flexibility B2B advisory code; avoid using for physical retail.",
+    "last_audited_utc": "2026-12-02 21:03:40.010141"
+  },
+  {
+    "kbli_code": "55193",
+    "title_id": "Penyediaan Akomodasi Jangka Pendek Lainnya (Vila)",
+    "title_en": "Short-Term Villa & Boutique Accommodation",
+    "sector_cluster": "Bali Hospitality",
+    "foreign_ownership_cap": "100% Foreign Allowed (Check Zoning)",
+    "min_capital_idr": 10000000000,
+    "risk_level": "Medium-High",
+    "kitas_eligible": true,
+    "vagal_brake_notes": "CRITICAL: Requires Tourism/Commercial zoning (ITR/KKPR) & SLF permit.",
+    "last_audited_utc": "2026-12-02 21:03:40.010141"
+  },
+  {
+    "kbli_code": "47919",
+    "title_id": "Perdagangan Eceran Melalui Media untuk Berbagai Macam Barang",
+    "title_en": "E-Commerce & Online Retail Trading",
+    "sector_cluster": "Cross-Border Trade",
+    "foreign_ownership_cap": "100% Foreign Allowed (PMA Threshold)",
+    "min_capital_idr": 10000000000,
+    "risk_level": "Low-Medium",
+    "kitas_eligible": true,
+    "vagal_brake_notes": "Requires PSE registration; do not mix retail & wholesale in one PT PMA.",
+    "last_audited_utc": "2026-12-02 21:03:40.010141"
+  },
+  {
+    "kbli_code": "74141",
+    "title_id": "Aktivitas Desain Konten Kreatif",
+    "title_en": "Creative Content & Digital Media Studio",
+    "sector_cluster": "Media & Production",
+    "foreign_ownership_cap": "100% Foreign Allowed (Positive List)",
+    "min_capital_idr": 10000000000,
+    "risk_level": "Low",
+    "kitas_eligible": true,
+    "vagal_brake_notes": "Clean code for agencies, YouTube/media studios, and design houses.",
+    "last_audited_utc": "2026-12-02 21:03:40.010141"
+  }
+]
