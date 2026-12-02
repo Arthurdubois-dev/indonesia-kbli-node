@@ -1,62 +1,77 @@
 [
   {
     "kbli_code": "62019",
+    "sector": "Tech & Digital",
     "title_id": "Aktivitas Pemrograman Komputer Lainnya",
     "title_en": "Custom Software & App Development",
-    "sector_cluster": "Tech & Digital",
-    "foreign_ownership_cap": "100% Foreign Allowed (Positive List)",
+    "title_fr": "Développement de logiciels sur mesure",
+    "foreign_cap": "100% Foreign Allowed",
     "min_capital_idr": 10000000000,
     "risk_level": "Low",
     "kitas_eligible": true,
-    "vagal_brake_notes": "Standard PT PMA tech code; low licensing friction on OSS-RBA.",
-    "last_audited_utc": "2026-12-02 16:43:08.212956"
+    "audit_note_en": "Standard PT PMA tech code; low OSS-RBA friction.",
+    "audit_note_fr": "Code PT PMA technologique standard ; faible friction sur OSS-RBA.",
+    "is_public_sample": true,
+    "audited_utc": "2026-12-02 23:51:48.739441"
   },
   {
     "kbli_code": "70209",
+    "sector": "Advisory & Services",
     "title_id": "Aktivitas Konsultasi Manajemen Lainnya",
     "title_en": "Management & Business Consulting",
-    "sector_cluster": "Advisory & Services",
-    "foreign_ownership_cap": "100% Foreign Allowed (Positive List)",
+    "title_fr": "Conseil en gestion et stratégie d'entreprise",
+    "foreign_cap": "100% Foreign Allowed",
     "min_capital_idr": 10000000000,
     "risk_level": "Low",
     "kitas_eligible": true,
-    "vagal_brake_notes": "High-flexibility B2B advisory code; avoid using for physical retail.",
-    "last_audited_utc": "2026-12-02 16:43:08.212964"
+    "audit_note_en": "High-flexibility B2B advisory code; excludes retail.",
+    "audit_note_fr": "Code de conseil B2B très flexible ; exclut la vente au détail.",
+    "is_public_sample": true,
+    "audited_utc": "2026-12-02 23:51:48.739441"
   },
   {
     "kbli_code": "55193",
+    "sector": "Bali Hospitality",
     "title_id": "Penyediaan Akomodasi Jangka Pendek Lainnya (Vila)",
     "title_en": "Short-Term Villa & Boutique Accommodation",
-    "sector_cluster": "Bali Hospitality",
-    "foreign_ownership_cap": "100% Foreign Allowed (Check Zoning)",
+    "title_fr": "Hébergement touristique de courte durée et villas",
+    "foreign_cap": "100% Foreign Allowed (Zoning Check)",
     "min_capital_idr": 10000000000,
     "risk_level": "Medium-High",
     "kitas_eligible": true,
-    "vagal_brake_notes": "CRITICAL: Requires Tourism/Commercial zoning (ITR/KKPR) & SLF permit.",
-    "last_audited_utc": "2026-12-02 16:43:08.212965"
+    "audit_note_en": "CRITICAL: Requires Tourism/Commercial zoning (ITR/KKPR) & SLF.",
+    "audit_note_fr": "CRITIQUE : Exige un zonage touristique/commercial (ITR/KKPR) et certificat SLF.",
+    "is_public_sample": true,
+    "audited_utc": "2026-12-02 23:51:48.739441"
   },
   {
     "kbli_code": "47919",
-    "title_id": "Perdagangan Eceran Melalui Media untuk Berbagai Macam Barang",
+    "sector": "Cross-Border Trade",
+    "title_id": "Perdagangan Eceran Melalui Media",
     "title_en": "E-Commerce & Online Retail Trading",
-    "sector_cluster": "Cross-Border Trade",
-    "foreign_ownership_cap": "100% Foreign Allowed (PMA Threshold)",
+    "title_fr": "Commerce électronique et vente au détail en ligne",
+    "foreign_cap": "100% Foreign Allowed (PMA Rules)",
     "min_capital_idr": 10000000000,
     "risk_level": "Low-Medium",
     "kitas_eligible": true,
-    "vagal_brake_notes": "Requires PSE registration; do not mix retail & wholesale in one PT PMA.",
-    "last_audited_utc": "2026-12-02 16:43:08.212966"
+    "audit_note_en": "Requires PSE registration; do not mix retail & wholesale.",
+    "audit_note_fr": "Exige l'enregistrement PSE ; ne pas cumuler détail et gros.",
+    "is_public_sample": true,
+    "audited_utc": "2026-12-02 23:51:48.739441"
   },
   {
     "kbli_code": "74141",
+    "sector": "Media & Production",
     "title_id": "Aktivitas Desain Konten Kreatif",
     "title_en": "Creative Content & Digital Media Studio",
-    "sector_cluster": "Media & Production",
-    "foreign_ownership_cap": "100% Foreign Allowed (Positive List)",
+    "title_fr": "Studio de création de contenu et médias numériques",
+    "foreign_cap": "100% Foreign Allowed",
     "min_capital_idr": 10000000000,
     "risk_level": "Low",
     "kitas_eligible": true,
-    "vagal_brake_notes": "Clean code for agencies, YouTube/media studios, and design houses.",
-    "last_audited_utc": "2026-12-02 16:43:08.212966"
+    "audit_note_en": "Clean code for agencies and digital production studios.",
+    "audit_note_fr": "Classification adaptée aux agences et studios numériques.",
+    "is_public_sample": true,
+    "audited_utc": "2026-12-02 23:51:48.739441"
   }
 ]
