@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Indonesia PT PMA & KBLI Verification Node (EN / FR)</title>
+  <title>Indonesia PT PMA & KBLI Verification Portal (EN / FR)</title>
   <style>
     body { font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #e2e8f0; max-width: 860px; margin: 40px auto; padding: 0 20px; line-height: 1.6; }
     .top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
-    h1 { color: #38bdf8; font-size: 1.6rem; margin: 0; }
+    h1 { color: #38bdf8; font-size: 1.55rem; margin: 0; }
     .btn { background: #1e293b; color: #38bdf8; border: 1px solid #38bdf8; padding: 8px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; }
     .btn.active { background: #38bdf8; color: #0f172a; }
     .sub { color: #94a3b8; margin: 10px 0 24px; }
@@ -21,14 +21,14 @@
 </head>
 <body>
   <div class="top">
-    <h1 id="t">Indonesia PT PMA & KBLI Verification Node</h1>
+    <h1 id="t">Indonesia PT PMA & KBLI Verification Portal</h1>
     <div>
       <button class="btn active" id="ben" onclick="setL('en')">English</button>
       <button class="btn" id="bfr" onclick="setL('fr')">Français</button>
     </div>
   </div>
   <p class="sub" id="s">Pre-audited OSS-RBA & Positive Investment List verification for foreign founders in Bali & Jakarta.</p>
-  <input type="text" id="q" placeholder="Search KBLI code or sector (e.g. 62019, villa, logiciel, conseil)..." />
+  <input type="text" id="q" placeholder="Search KBLI code or sector (e.g. 62019, villa, software, consulting)..." />
   <div id="res"></div>
   <div class="cta">
     <h3 id="ct">Unlock the Complete Pre-Audited PT PMA & KBLI Vault (EN + FR)</h3>
@@ -42,11 +42,11 @@
       lang = l;
       document.getElementById('ben').classList.toggle('active', l === 'en');
       document.getElementById('bfr').classList.toggle('active', l === 'fr');
-      document.getElementById('t').textContent = l === 'en' ? 'Indonesia PT PMA & KBLI Verification Node' : 'Nœud de Vérification PT PMA & KBLI (Indonésie)';
-      document.getElementById('s').textContent = l === 'en' ? 'Pre-audited OSS-RBA & Positive Investment List verification for foreign founders in Bali & Jakarta.' : 'Référentiel pré-audité OSS-RBA et Liste Positive d’Investissement pour fondateurs étrangers à Bali et Jakarta.';
+      document.getElementById('t').textContent = l === 'en' ? 'Indonesia PT PMA & KBLI Verification Portal' : 'Portail d’Audit PT PMA & KBLI — Indonésie';
+      document.getElementById('s').textContent = l === 'en' ? 'Pre-audited OSS-RBA & Positive Investment List verification for foreign founders in Bali & Jakarta.' : 'Référentiel pré-audité (OSS-RBA et Liste Positive d’Investissement) destiné aux fondateurs étrangers à Bali et Jakarta.';
       document.getElementById('q').placeholder = l === 'en' ? 'Search KBLI code or sector (e.g. 62019, villa, software, consulting)...' : 'Rechercher un code KBLI ou un secteur (ex. 62019, villa, logiciel, conseil)...';
-      document.getElementById('ct').textContent = l === 'en' ? 'Unlock the Complete Pre-Audited PT PMA & KBLI Vault (EN + FR)' : 'Accéder au Référentiel Complet Pré-Audité PT PMA & KBLI (FR + EN)';
-      document.getElementById('cd').textContent = l === 'en' ? 'Full structured CSV + JSON database with KITAS eligibility, Bali ITR/KKPR zoning flags, and OSS-RBA compliance notes.' : 'Base de données structurée (CSV + JSON) incluant l’éligibilité KITAS, les alertes de zonage ITR/KKPR à Bali et les notes de conformité OSS-RBA.';
+      document.getElementById('ct').textContent = l === 'en' ? 'Unlock the Complete Pre-Audited PT PMA & KBLI Vault (EN + FR)' : 'Accéder au Référentiel Complet PT PMA & KBLI (FR + EN)';
+      document.getElementById('cd').textContent = l === 'en' ? 'Full structured CSV + JSON database with KITAS eligibility, Bali ITR/KKPR zoning flags, and OSS-RBA compliance notes.' : 'Base de données complète (CSV + JSON) incluant l’éligibilité KITAS, les alertes de zonage ITR/KKPR à Bali et les notes de conformité OSS-RBA.';
       document.getElementById('cb').textContent = l === 'en' ? 'Download Full Audit Vault ($39)' : 'Télécharger le Référentiel Complet (39 $)';
       render();
     }
@@ -56,12 +56,12 @@
         <div class="card">
           <div>
             <span class="badge">KBLI ${n.kbli_code}</span>
-            <span class="badge ${n.risk_level.includes('High') ? 'warn' : ''}">${lang === 'en' ? 'Risk' : 'Risque'}: ${n.risk_level}</span>
-            <span class="badge">KITAS: ${n.kitas_eligible ? (lang === 'en' ? 'Eligible' : 'Éligible') : (lang === 'en' ? 'Restricted' : 'Restreint')}</span>
+            <span class="badge ${n.risk_en.includes('High') ? 'warn' : ''}">${lang === 'en' ? 'Risk: ' + n.risk_en : 'Risque : ' + n.risk_fr}</span>
+            <span class="badge">KITAS${lang === 'en' ? ': ' : ' : '}${n.kitas_eligible ? (lang === 'en' ? 'Eligible' : 'Éligible') : (lang === 'en' ? 'Restricted' : 'Restreint')}</span>
           </div>
           <h3>${lang === 'en' ? n.title_en : n.title_fr} <small style="color:#94a3b8;">(${n.title_id})</small></h3>
-          <p><strong>${lang === 'en' ? 'Foreign Cap' : 'Détention Étrangère'}:</strong> ${n.foreign_cap} | <strong>${lang === 'en' ? 'Min Plan' : 'Capital Minimum'}:</strong> IDR ${(n.min_capital_idr/1e9).toFixed(0)}B</p>
-          <p style="color:#cbd5e1;"><strong>${lang === 'en' ? 'Audit Note' : 'Note d’Audit'}:</strong> ${lang === 'en' ? n.audit_note_en : n.audit_note_fr}</p>
+          <p><strong>${lang === 'en' ? 'Foreign Cap: ' : 'Détention étrangère : '}</strong>${lang === 'en' ? n.foreign_cap_en : n.foreign_cap_fr} | <strong>${lang === 'en' ? 'Min Plan: ' : 'Investissement minimal : '}</strong>${lang === 'en' ? 'IDR ' + (n.min_capital_idr/1e9).toFixed(0) + 'B' : (n.min_capital_idr/1e9).toFixed(0) + ' Mrd IDR'}</p>
+          <p style="color:#cbd5e1;"><strong>${lang === 'en' ? 'Audit Note: ' : 'Note d’audit : '}</strong>${lang === 'en' ? n.audit_note_en : n.audit_note_fr}</p>
         </div>`).join('');
     }
     document.getElementById('q').addEventListener('input', render);
