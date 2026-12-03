@@ -1,4 +1,3 @@
-@'
 import duckdb, json, csv
 from datetime import datetime, timezone
 
@@ -15,7 +14,6 @@ nodes = [
     ("74909","Consulting","Aktivitas Profesional, Ilmiah dan Teknis Lainnya","Specialized Professional & Technical Advisory","Conseil professionnel, scientifique et technique sp\u00e9cialis\u00e9","100% Foreign Allowed","100 % d\u00e9tention \u00e9trang\u00e8re autoris\u00e9e",10000000000,"Low-Medium","Faible \u00e0 mod\u00e9r\u00e9",True,"Catch-all advisory code; confirm sub-sector scope with notary.","Code de conseil polyvalent ; valider le p\u00e9rim\u00e8tre exact avec le notaire.",False,now),
     ("82990","Consulting","Aktivitas Jasa Penunjang Usaha Lainnya","B2B Business Support & Operations Outsourcing","Services de soutien aux entreprises et externalisation","100% Foreign Allowed","100 % d\u00e9tention \u00e9trang\u00e8re autoris\u00e9e",10000000000,"Low","Faible",True,"Covers back-office operations and corporate support services.","Couvre les services de back-office et d\u2019assistance op\u00e9rationnelle aux entreprises.",False,now)
 ]
-'@ | Set-Content harvester.py -Encoding UTF8; Write-Host "[BLOCK 1/5 OK] 10 nodes staged."
 nodes += [
     ("55193","Bali Hospitality","Penyediaan Akomodasi Jangka Pendek Lainnya (Vila)","Short-Term Villa & Boutique Accommodation","H\u00e9bergement touristique de courte dur\u00e9e et villas","100% Foreign Allowed (Zoning Check)","100 % autoris\u00e9 (sous r\u00e9serve de zonage)",10000000000,"Medium-High","Mod\u00e9r\u00e9 \u00e0 \u00e9lev\u00e9",True,"CRITICAL: Requires Tourism/Commercial zoning (ITR/KKPR) & SLF.","POINT CRITIQUE : Imp\u00e9rativement situ\u00e9 en zone touristique ou commerciale (ITR/KKPR) avec certificat SLF valide.",True,now),
     ("55110","Bali Hospitality","Hotel Bintang","Star-Rated Hotel Operations","Exploitation h\u00f4teli\u00e8re class\u00e9e","100% Foreign Allowed","100 % d\u00e9tention \u00e9trang\u00e8re autoris\u00e9e",10000000000,"Medium-High","Mod\u00e9r\u00e9 \u00e0 \u00e9lev\u00e9",True,"Requires TDUP/OSS tourism certification, AMDAL/UKL-UPL, and SLF.","Exige la certification touristique OSS, l\u2019\u00e9tude environnementale UKL-UPL et le certificat SLF.",False,now),
