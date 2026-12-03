@@ -14,7 +14,7 @@
     "audit_note_en": "Standard PT PMA tech code; low OSS-RBA friction.",
     "audit_note_fr": "Classification PT PMA standard pour le secteur numérique ; démarches fluides sur le portail OSS-RBA.",
     "is_public_sample": true,
-    "audited_utc": "2026-12-04 04:00:36.157836"
+    "audited_utc": "2026-12-03 21:00:58.462337"
   },
   {
     "kbli_code": "70209",
@@ -31,7 +31,7 @@
     "audit_note_en": "High-flexibility B2B advisory code; excludes retail.",
     "audit_note_fr": "Code de conseil B2B particulièrement souple ; activités de vente au détail exclues.",
     "is_public_sample": true,
-    "audited_utc": "2026-12-04 04:00:36.157836"
+    "audited_utc": "2026-12-03 21:00:58.462337"
   },
   {
     "kbli_code": "55193",
@@ -48,7 +48,7 @@
     "audit_note_en": "CRITICAL: Requires Tourism/Commercial zoning (ITR/KKPR) & SLF.",
     "audit_note_fr": "POINT CRITIQUE : Impérativement situé en zone touristique ou commerciale (ITR/KKPR) avec certificat SLF valide.",
     "is_public_sample": true,
-    "audited_utc": "2026-12-04 04:00:36.157836"
+    "audited_utc": "2026-12-03 21:00:58.462337"
   },
   {
     "kbli_code": "47919",
@@ -65,7 +65,7 @@
     "audit_note_en": "Requires PSE registration; do not mix retail & wholesale.",
     "audit_note_fr": "Enregistrement PSE obligatoire ; ne pas cumuler vente au détail et commerce de gros au sein d’une même société.",
     "is_public_sample": true,
-    "audited_utc": "2026-12-04 04:00:36.157836"
+    "audited_utc": "2026-12-03 21:00:58.462337"
   },
   {
     "kbli_code": "74141",
@@ -82,6 +82,6 @@
     "audit_note_en": "Clean code for agencies and digital production studios.",
     "audit_note_fr": "Classification adaptée aux agences créatives et studios de production audiovisuelle ou digitale.",
     "is_public_sample": true,
-    "audited_utc": "2026-12-04 04:00:36.157836"
+    "audited_utc": "2026-12-03 21:00:58.462337"
   }
 ]
